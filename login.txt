@@ -2,4 +2,4 @@ Login System
 
 Initial login feature placeholder.
 
-Created by Help Desk Team.
+Created by Infrastructure Team.
